@@ -1,5 +1,5 @@
 // Do not remove the include below
-#include "bitrightshiftflipper.h"
+#include "bitrightshiftflipper.hpp"
 
 
 //The setup function is called once at startup of the sketch
